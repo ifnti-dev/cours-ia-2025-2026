@@ -1,0 +1,19 @@
+# Inference
+torch>=2.0.0
+transformers>=4.40.0
+peft>=0.10.0
+accelerate>=0.29.3
+
+# Interface
+gradio>=4.0.0
+
+# Fine-tuning (optionnel)
+datasets>=2.19.0
+sentencepiece>=0.2.0
+evaluate>=0.4.2
+trl>=0.8.6
+
+# Divers
+google-genai
+python-dotenv
+langchain-google-genai
